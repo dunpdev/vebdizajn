@@ -10625,7 +10625,7 @@ router.get('/vak', (req, res) => {
   let resp = {
     sabah: `6:15`,
     sabahEH: `5:00`,
-    sabahN: `6:00`,
+    sabahN: `6:15`,
     sabahV: `6:00`,
     sabahA: `6:15`,
     sabahCT: `${ezan.getHours()}:${ezan.getMinutes().toString().padStart(2, "0")}`,
